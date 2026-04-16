@@ -98,4 +98,18 @@ public class App {
         }
     }
 
+    public static void filtrarpornome(){
+        Scanner sc = new Scanner(System.in);
+        String nome;
+        System.out.println("DIgite o nome a se filtrado:  ");
+        nome = sc.nextLine();
+        for(Aluno individuo : alunos){
+            if(individuo.getNome().contains(nome)){
+                System.out.println("Nome: "+individuo.getNome());
+                System.out.println("Nome: "+individuo.getTurma());
+                System.out.println("-----------------------------------------------------------------------------");
+            }
+        }
+    }
+
 }
